@@ -1,0 +1,8 @@
+[versions]
+agp = "7.4.2"
+
+[libraries]
+android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }

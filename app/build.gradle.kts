@@ -1,5 +1,6 @@
 plugins {
     id("com.android.application")
+    id("wastewizard.android.app")
     kotlin("android")
     id("kotlinx-serialization")
     id("com.google.devtools.ksp")
@@ -13,8 +14,6 @@ android {
         applicationId = "com.nathankrebs.wastewizard"
         minSdk = AppVersions.MIN
         targetSdk = AppVersions.TARGET
-        versionCode = 1
-        versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -30,13 +29,6 @@ android {
                 "proguard-rules.pro"
             )
         }
-    }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
-    }
-    kotlinOptions {
-        jvmTarget = "1.8"
     }
     buildFeatures {
         compose = true
